@@ -1,0 +1,46 @@
+PHASE: 3 - DYNAMIC UI (ENTITLEMENT DRIVEN)
+
+OBJECTIVE:
+Make frontend dynamic using backend entitlements
+
+--------------------------------------------------
+FEATURES
+--------------------------------------------------
+
+- Route access control
+- Dynamic navbar/sidebar
+- Field-level visibility
+- Permission-based rendering
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- APIs to send permissions
+- Mapping UI fields to permissions
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Route guards
+- Conditional rendering
+- Dynamic menu generation
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Permission APIs
+- [FE] Dynamic routing
+- [FE] Field renderer integration
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Example restricted page
+- Permission flow explanation

@@ -1,0 +1,313 @@
+PROJECT: MoneyMap
+
+TYPE: Full Stack Personal Finance Management System
+
+--------------------------------------------------
+PROJECT VISION
+--------------------------------------------------
+
+Build a secure, scalable personal finance management system
+to track income, expenses, budgets, investments, goals, and net worth.
+
+The system will provide:
+- Financial tracking
+- Visual dashboards
+- Intelligent insights
+- Modular and scalable architecture
+
+--------------------------------------------------
+ARCHITECTURE
+--------------------------------------------------
+
+BACKEND:
+- Spring Boot (Multi-module)
+
+Modules:
+- mm-parent (dependency management)
+- mm-model
+  - entity
+  - repository
+  - dto
+  - enums
+  - constants
+  - exceptions
+- mm-lib
+  - utils
+  - mapper
+  - shared services
+- mm-auth
+  - controller
+  - service
+  - security
+  - exception handler
+- mm-service
+  - feature-based modules
+  - each module:
+    - controller
+    - service
+    - exception handler
+
+TECH:
+- Spring Boot 4.x
+- Spring Web
+- Spring Data JPA
+- Spring Security
+- JWT
+- Lombok
+- MapStruct (optional)
+- Maven
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- React (CRA)
+- Material UI (MUI)
+- Axios
+- React Router
+- Recharts / Chart.js
+- Context API / Redux
+
+ARCHITECTURE:
+- Feature-based structure
+- Smart & Dumb components
+- Reusable component system
+
+FOLDER STRUCTURE:
+
+src/
+├── auth/
+├── axiosinstance/
+├── components/
+│   ├── button/
+│   ├── table/
+│   ├── alertbox/
+│   ├── navbar/
+│   ├── sidebar/
+│   ├── fieldrenderer/
+│   └── ...
+├── constants/
+├── mutation/
+├── service/
+├── pages/
+│   └── feature modules
+├── utils/
+├── app.jsx
+└── router.jsx
+
+FLOW:
+API → Service → Mutation → UI
+
+--------------------------------------------------
+DATABASE
+--------------------------------------------------
+
+- Oracle Database
+- Managed via SQL Developer
+
+--------------------------------------------------
+AUTH & AUTHORIZATION
+--------------------------------------------------
+
+- JWT Authentication
+- Entitlement system:
+  User → Group → Role → Permission
+
+- Used for:
+  - Route control
+  - UI visibility
+  - Field-level rendering
+
+--------------------------------------------------
+PROJECT PHASE OVERVIEW
+--------------------------------------------------
+
+PHASE 1: FOUNDATION
+- Setup backend multi-module structure
+- Build reusable frontend components
+- Setup routing and UI skeleton
+- No business logic
+
+PHASE 2: AUTHENTICATION + ENTITLEMENT
+- User login/signup
+- JWT implementation
+- Role & permission system
+- Secure APIs
+
+PHASE 3: DYNAMIC UI
+- Route protection
+- Dynamic navbar/sidebar
+- Field-level rendering via permissions
+
+PHASE 4: INCOME MODULE
+- Add income
+- List income
+- Monthly income summary
+- Recurring income
+
+PHASE 5: EXPENSE MODULE
+- Add expense
+- Category-based tracking
+- Expense summaries
+- Recurring expense
+
+PHASE 6: DASHBOARD
+- Total income/expense
+- Net savings
+- Charts (pie, bar, line)
+- Spending insights
+
+PHASE 7: BUDGET MANAGEMENT
+- Set category budgets
+- Track usage
+- Alerts at thresholds
+
+PHASE 8: FINANCIAL GOALS
+- Create goals
+- Track savings progress
+- Goal completion tracking
+
+PHASE 9: INVESTMENT TRACKING
+- Track assets (stocks, MF, etc.)
+- Calculate returns
+- Portfolio allocation
+
+PHASE 10: NET WORTH
+- Track liabilities
+- Calculate net worth
+- Financial summary dashboard
+
+--------------------------------------------------
+ER DIAGRAM (USE IN ALL PHASES)
+--------------------------------------------------
+
+Table users {
+  id bigint [pk]
+  name varchar
+  email varchar [unique]
+  password varchar
+  created_at timestamp
+}
+
+Table income {
+  id bigint [pk]
+  user_id bigint
+  amount decimal
+  source varchar
+  date date
+  description varchar
+  is_recurring boolean
+}
+
+Table expense {
+  id bigint [pk]
+  user_id bigint
+  amount decimal
+  category varchar
+  date date
+  description varchar
+  is_recurring boolean
+}
+
+Table category {
+  id bigint [pk]
+  name varchar
+}
+
+Table budget {
+  id bigint [pk]
+  user_id bigint
+  category_id bigint
+  limit_amount decimal
+  month varchar
+}
+
+Table investment {
+  id bigint [pk]
+  user_id bigint
+  type varchar
+  buy_price decimal
+  current_price decimal
+  quantity decimal
+  purchase_date date
+}
+
+Table goals {
+  id bigint [pk]
+  user_id bigint
+  target_amount decimal
+  current_amount decimal
+  target_date date
+}
+
+Table liabilities {
+  id bigint [pk]
+  user_id bigint
+  type varchar
+  amount decimal
+}
+
+Ref: income.user_id > users.id
+Ref: expense.user_id > users.id
+Ref: expense.category > category.name
+Ref: budget.user_id > users.id
+Ref: budget.category_id > category.id
+Ref: investment.user_id > users.id
+Ref: goals.user_id > users.id
+Ref: liabilities.user_id > users.id
+
+--------------------------------------------------
+GLOBAL RULES
+--------------------------------------------------
+
+- Each phase is developed in a separate chat
+- Always paste:
+  - MASTER CONTEXT
+  - PHASE CONTEXT
+
+- Do NOT mix phases
+- Do NOT pre-build future features
+- Keep modules loosely coupled
+
+- Strict flow:
+  API → Service → Mutation → UI
+
+--------------------------------------------------
+DELIVERY AFTER EACH PHASE
+--------------------------------------------------
+
+Return:
+
+1. Backend:
+   - APIs created
+   - Structure
+
+2. Frontend:
+   - Pages/screens
+   - Components used
+
+3. Integration:
+   - API → UI flow
+
+4. Notes:
+   - Assumptions
+   - Improvements
+
+--------------------------------------------------
+README TEMPLATE
+--------------------------------------------------
+
+# MoneyMap - Phase X
+
+## Objective
+(Phase goal)
+
+## Features
+- Feature 1
+- Feature 2
+
+## Tech
+Spring Boot + React
+
+## Status
+Completed / In Progress

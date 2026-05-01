@@ -1,0 +1,39 @@
+PHASE: 10 - NET WORTH
+
+OBJECTIVE:
+Calculate overall financial health
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- Liability entity
+- APIs:
+  - Add liability
+  - Get liabilities
+- Net worth calculation:
+  Investments - Liabilities
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Net worth dashboard
+- Summary cards
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Liability APIs
+- [BE] Net worth API
+- [FE] Net worth UI
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Final calculation breakdown

@@ -1,0 +1,58 @@
+PHASE: 2 - AUTHENTICATION + ENTITLEMENT
+
+OBJECTIVE:
+Implement authentication and authorization system
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+FEATURES:
+- User registration
+- User login
+- JWT generation & validation
+- Password encryption (BCrypt)
+
+ENTITLEMENT SYSTEM:
+- User
+- Group
+- Role
+- Permission
+- Mapping between them
+
+APIs:
+- Register
+- Login
+- Get user details
+
+SECURITY:
+- Spring Security config
+- JWT filter
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+FEATURES:
+- Login page
+- Signup page
+- Token storage (localStorage/session)
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] JWT authentication
+- [BE] Entitlement schema
+- [FE] Login/Signup UI
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Auth flow explanation
+- Token handling method
+- Entitlement structure

@@ -1,0 +1,39 @@
+PHASE: 7 - BUDGET MANAGEMENT
+
+OBJECTIVE:
+Control spending using budgets
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- Budget entity
+- APIs:
+  - Set budget
+  - Get budget vs spent
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Budget page
+- Progress bars
+- Alerts (80%)
+- Exceeded indicator
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Budget APIs
+- [FE] Budget UI
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Budget logic
+- Alert handling

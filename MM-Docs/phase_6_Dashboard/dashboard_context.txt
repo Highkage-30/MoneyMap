@@ -1,0 +1,43 @@
+PHASE: 6 - DASHBOARD
+
+OBJECTIVE:
+Provide analytics and insights
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- APIs:
+  - Total income
+  - Total expense
+  - Net savings
+  - Category breakdown
+  - Monthly trends
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Dashboard page
+- Charts:
+  - Pie chart
+  - Bar chart
+  - Line chart
+- Summary cards
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Dashboard APIs
+- [FE] Dashboard UI
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- API structure
+- Chart integration

@@ -1,0 +1,37 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.moneymap</groupId>
+    <artifactId>moneymap</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>mm-parent</module>
+        <module>mm-model</module>
+        <module>mm-lib</module>
+        <module>mm-auth</module>
+        <module>mm-service</module>
+    </modules>
+    <profiles>
+        <profile>
+            <id>mm</id>
+            <modules>
+                <module>mm-parent</module>
+                <module>mm-model</module>
+                <module>mm-lib</module>
+                <module>mm-auth</module>
+                <module>mm-service</module>
+            </modules>
+        </profile>
+        <profile>
+            <id>service</id>
+            <modules>
+                <module>mm-service</module>
+            </modules>
+        </profile>
+    </profiles>
+</project>

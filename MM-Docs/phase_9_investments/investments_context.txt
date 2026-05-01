@@ -1,0 +1,40 @@
+PHASE: 9 - INVESTMENT TRACKING
+
+OBJECTIVE:
+Track investments
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- Investment entity
+- APIs:
+  - Add investment
+  - Get investments
+- Calculations:
+  - Profit/Loss
+  - Current value
+  - Portfolio %
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Investment table
+- Summary cards
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Investment APIs
+- [FE] Investment UI
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Calculation logic

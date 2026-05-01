@@ -1,0 +1,44 @@
+PHASE: 4 - INCOME MODULE
+
+OBJECTIVE:
+Implement income tracking
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- Income entity, DTO, repository
+- APIs:
+  - Add income
+  - Get income list
+  - Monthly summary
+- Recurring income logic
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Income page
+- Add income form
+- Income table
+- Monthly summary UI
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Income entity + repo
+- [BE] Income APIs
+- [FE] Income UI
+- [FE] Integration
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- API list
+- UI screenshots
+- Data flow

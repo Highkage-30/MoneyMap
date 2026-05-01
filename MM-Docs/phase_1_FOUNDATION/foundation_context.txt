@@ -1,0 +1,82 @@
+PHASE: 1 - FOUNDATION
+
+OBJECTIVE:
+Establish complete project foundation for frontend and backend.
+No business logic, no authentication.
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+GOAL:
+Setup multi-module Spring Boot project
+
+STRUCTURE:
+- mm-parent (dependency management)
+- mm-model
+- mm-lib
+- mm-auth
+- mm-service
+
+TASKS:
+- Create parent pom.xml
+- Configure module dependencies
+- Setup base package structure
+- Add dependencies:
+  - Spring Web
+  - Spring Data JPA
+  - Lombok
+- Create dummy entity + DTO (for validation)
+
+NO:
+- No controllers
+- No APIs
+- No DB integration required yet
+
+--------------------------------------------------
+FRONTEND (MAIN FOCUS)
+--------------------------------------------------
+
+GOAL:
+Build reusable UI component system
+
+COMPONENTS:
+- Button (variants)
+- Input Field Renderer (dynamic)
+- AlertBox
+- Navbar
+- Sidebar
+- Table (MRT)
+- Modal
+- Loader
+
+STRUCTURE:
+- Follow feature-based + reusable structure
+
+FUNCTIONALITY:
+- App starts on Home Page
+- Navbar:
+  - Logo → Home
+  - Login button
+  - Signup button
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Basic manual UI testing
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [FE] Setup React structure
+- [FE] Create reusable components
+- [FE] Navbar + routing
+- [BE] Setup multi-module project
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Folder structure
+- Component list
+- UI screenshots
+- Any blockers

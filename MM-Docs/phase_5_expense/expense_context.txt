@@ -1,0 +1,42 @@
+PHASE: 5 - EXPENSE MODULE
+
+OBJECTIVE:
+Implement expense tracking
+
+--------------------------------------------------
+BACKEND
+--------------------------------------------------
+
+- Expense entity, DTO, repository
+- Category support
+- APIs:
+  - Add expense
+  - Get expense list
+  - Monthly summary
+- Recurring expense
+
+--------------------------------------------------
+FRONTEND
+--------------------------------------------------
+
+- Expense page
+- Category dropdown
+- Expense form
+- Expense table
+
+--------------------------------------------------
+TESTING
+--------------------------------------------------
+- Testing must be done after development
+
+--------------------------------------------------
+GITHUB ISSUES
+--------------------------------------------------
+- [BE] Expense APIs
+- [FE] Expense UI
+
+--------------------------------------------------
+RETURN REQUIRED
+--------------------------------------------------
+- Category handling
+- Integration details
