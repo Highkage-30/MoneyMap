@@ -1,17 +1,18 @@
+// AppProvider.tsx
+
 import { ThemeProvider } from "@mui/material/styles";
 import theme from "../theme/theme";
-import React from "react";
 import { AlertProvider } from "../../context/AlertContext";
+import { MenuProvider } from "./MenuProvider";
+import React from "react";
 
-interface Props {
-  children: React.ReactNode;
-}
-
-export default function AppProvider({ children }: Props) {
+export default function AppProvider({ children }: any) {
   return (
     <ThemeProvider theme={theme}>
       <AlertProvider>
-        {children}
+        <MenuProvider>
+          {children}
+        </MenuProvider>
       </AlertProvider>
     </ThemeProvider>
   );

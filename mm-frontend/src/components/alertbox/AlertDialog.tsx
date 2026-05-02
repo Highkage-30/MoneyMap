@@ -16,20 +16,24 @@ import InfoIcon from "@mui/icons-material/Info";
 import type { AlertConfig } from "@/types/alert.types";
 import React from "react";
 
-const getIcon = (type: string) => {
+const getConfig = (type: string) => {
   switch (type) {
     case "success":
-      return <CheckCircleIcon color="success" />;
+      return { bg: "#2e7d32", color: "#fff", icon: <CheckCircleIcon /> };
     case "error":
-      return <ErrorIcon color="error" />;
+      return { bg: "#d32f2f", color: "#fff", icon: <ErrorIcon /> };
     case "warning":
-      return <WarningIcon color="warning" />;
+      return { bg: "#ed6c02", color: "#fff", icon: <WarningIcon /> };
     case "info":
-      return <InfoIcon color="info" />;
+      return { bg: "#0288d1", color: "#fff", icon: <InfoIcon /> };
     case "confirm":
-      return <WarningIcon color="warning" />;
+      return {
+        bg: "#ffffff",
+        color: "#000",
+        icon: <WarningIcon color="warning" />,
+      };
     default:
-      return null;
+      return { bg: "#ffffff", color: "#000", icon: null };
   }
 };
 
@@ -41,43 +45,69 @@ export default function AlertDialog({
   onConfirm,
   onCancel,
 }: AlertConfig) {
-  return (
-    <Dialog open={open} onClose={onCancel} maxWidth="xs" fullWidth>
-      
-      {title && <DialogTitle>{title}</DialogTitle>}
+  const { bg, color, icon } = getConfig(type);
+  const isConfirm = type === "confirm";
 
+  return (
+    <Dialog
+      open={open}
+      onClose={onCancel}
+      maxWidth="xs"
+      fullWidth
+      sx={{
+        "& .MuiPaper-root": {
+          backgroundColor: `${bg} !important`,
+          color: `${color} !important`,
+          borderRadius: "12px !important",
+          overflow: "hidden",
+          boxShadow: "0 8px 24px rgba(0,0,0,0.2)",
+        },
+      }}
+    >
+      {/* TITLE */}
+      {title && (
+        <DialogTitle sx={{ color }}>
+          {title}
+        </DialogTitle>
+      )}
+
+      {/* CONTENT */}
       <DialogContent>
         <Box sx={{ display: "flex", alignItems: "center", gap: 2 }}>
-          {getIcon(type)}
-          <Typography>{message}</Typography>
+          {React.cloneElement(icon as any, {
+            sx: { color },
+          })}
+          <Typography sx={{ color }}>
+            {message}
+          </Typography>
         </Box>
       </DialogContent>
 
+      {/* ACTIONS */}
       <DialogActions>
-        {/* CANCEL */}
-        {(type === "confirm" || onCancel) && (
-          <Button onClick={onCancel} color="secondary">
+        {(isConfirm || onCancel) && (
+          <Button onClick={onCancel} sx={{ color }}>
             Cancel
           </Button>
         )}
 
-        {/* OK / CONFIRM */}
         <Button
           onClick={onConfirm || onCancel}
-          variant="contained"
-          color={
-            type === "error"
-              ? "error"
-              : type === "warning"
-              ? "warning"
-              : type === "success"
-              ? "success"
-              : "primary"
-          }
+          variant={isConfirm ? "contained" : "outlined"}
+          sx={{
+            color: isConfirm ? "#fff" : color,
+            borderColor: color,
+            ...(isConfirm && {
+              backgroundColor: "#1976d2",
+              "&:hover": {
+                backgroundColor: "#1565c0",
+              },
+            }),
+          }}
         >
-          {type === "confirm" ? "Confirm" : "OK"}
+          {isConfirm ? "Confirm" : "OK"}
         </Button>
       </DialogActions>
     </Dialog>
   );
-}
+} 
